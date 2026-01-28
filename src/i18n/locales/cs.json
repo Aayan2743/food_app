@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "categories": "Kategorie",
+    "menu": "Menu",
+    "aboutUs": "O nás",
+    "aboutIndianFood": "O indické kuchyni",
+    "login": "Přihlásit se",
+    "myAccount": "Můj účet"
+  },
+  "hero": {
+    "title": "Autentické jihoindické chutě",
+    "subtitle": "Zažijte bohaté dědictví jihoindické kuchyně s našimi tradičními recepty, připravovanými s láskou a péčí po generace.",
+    "orderNow": "Objednat nyní",
+    "scrollDown": "Prohlédnout menu"
+  },
+  "categories": {
+    "title": "Prozkoumat kategorie",
+    "breakfast": "Snídaně",
+    "meals": "Jídla",
+    "snacks": "Svačiny",
+    "beverages": "Nápoje"
+  },
+  "menu": {
+    "title": "Naše menu",
+    "subtitle": "Objevte naši pečlivě sestavenou nabídku autentických jihoindických pokrmů",
+    "addToCart": "Do košíku",
+    "veg": "Vegetariánské",
+    "nonVeg": "Nevegetariánské"
+  },
+  "popular": {
+    "title": "Oblíbené pokrmy",
+    "subtitle": "Milované tisíci milovníky jídla"
+  },
+  "features": {
+    "title": "Proč si vybrat nás",
+    "subtitle": "Jsme odhodláni přinést vám ten nejautentičtější jihoindický zážitek, přímo na dosah ruky",
+    "authentic": "Autentické recepty",
+    "authenticDesc": "Tradiční recepty předávané po generace",
+    "fresh": "Čerstvé ingredience",
+    "freshDesc": "Každý den čerstvé, lokálně získávané ingredience",
+    "fast": "Rychlé doručení",
+    "fastDesc": "Horké jídlo doručené k vašim dveřím za 30 minut",
+    "quality": "Prémiová kvalita",
+    "qualityDesc": "Pouze ty nejlepší ingredience pro vaše jídlo"
+  },
+  "testimonials": {
+    "title": "Zákaznická láska",
+    "subtitle": "Nevěřte jen nám – poslechněte si, co říkají naši spokojení zákazníci",
+    "verifiedCustomer": "Ověřený zákazník"
+  },
+  "about": {
+    "title": "Náš příběh",
+    "subtitle": "Vášeň pro autentické chutě",
+    "description": "SpiceGarden se narodil z hluboké lásky k jihoindické kuchyni a touhy sdílet tyto neuvěřitelné chutě se světem. Naše cesta začala v malé kuchyni, kde se po generace předávaly rodinné recepty.",
+    "mission": "Naším posláním je přinést autentické jihoindické chutě do každého domu, zachovat tradici a zároveň přijmout moderní pohodlí."
+  },
+  "indianFood": {
+    "title": "Kouzlo jihoindické kuchyně",
+    "subtitle": "Objevte bohaté dědictví, vědu a umění za chutěmi, které okouzlují milovníky jídla po staletí",
+    "spices": {
+      "title": "Věda koření",
+      "description": "Jihoindická kuchyně používá více než 30 různých koření, každé pečlivě vybrané pro své léčivé vlastnosti a chuťové profily. Kurkuma pro své protizánětlivé účinky, černý pepř pro trávení a kari listy pro své antioxidační vlastnosti."
+    },
+    "fermentation": {
+      "title": "Umění fermentace",
+      "description": "Tradiční jihoindické pokrmy jako idli, dósa a appam spoléhají na přírodní fermentaci, proces, který zvyšuje nutriční hodnotu, napomáhá trávení a vytváří jedinečnou nakyslou chuť, která definuje tyto oblíbené pokrmy."
+    },
+    "coconut": {
+      "title": "Kokos: Strom života",
+      "description": "Kokosová palma je ústředním prvkem jihoindického vaření. Od kokosového oleje na vaření po kokosové mléko v kari, strouhaný kokos v čatní a kokosovou vodu jako osvěžení – nic nepřijde nazmar."
+    }
+  },
+  "cart": {
+    "title": "Váš košík",
+    "empty": "Váš košík je prázdný",
+    "emptyDesc": "Přidejte lahodné položky z našeho menu",
+    "subtotal": "Mezisoučet",
+    "tax": "Daň (5%)",
+    "total": "Celkem",
+    "checkout": "Pokračovat k pokladně"
+  },
+  "login": {
+    "title": "Vítejte zpět!",
+    "subtitle": "Zadejte své telefonní číslo pro pokračování",
+    "phoneLabel": "Telefonní číslo",
+    "phonePlaceholder": "Zadejte telefonní číslo",
+    "sendOtp": "Odeslat OTP",
+    "otpTitle": "Ověřte své číslo",
+    "otpSubtitle": "Zadejte 4místný kód zaslaný na",
+    "verifyOtp": "Ověřit OTP",
+    "resendOtp": "Znovu odeslat OTP",
+    "success": "Přihlášení úspěšné!",
+    "successDesc": "Vítejte zpět ve SpiceGarden"
+  },
+  "checkout": {
+    "title": "Pokladna",
+    "orderSummary": "Souhrn objednávky",
+    "deliveryAddress": "Doručovací adresa",
+    "addressPlaceholder": "Zadejte svou plnou adresu",
+    "paymentMethod": "Způsob platby",
+    "upi": "UPI",
+    "card": "Karta",
+    "wallet": "Peněženka",
+    "placeOrder": "Zadat objednávku",
+    "processing": "Zpracování..."
+  },
+  "orderSuccess": {
+    "title": "Objednávka úspěšně zadána!",
+    "subtitle": "Vaše objednávka je potvrzena a brzy bude připravena.",
+    "orderId": "ID objednávky",
+    "estimatedTime": "Odhadovaný čas doručení",
+    "minutes": "minut",
+    "continueShopping": "Pokračovat v nakupování"
+  },
+  "account": {
+    "title": "Můj účet",
+    "orders": "Moje objednávky",
+    "wishlist": "Můj seznam přání",
+    "logout": "Odhlásit se",
+    "ordersEmpty": "Zatím žádné objednávky",
+    "ordersEmptyDesc": "Zadejte svou první objednávku, abyste ji zde viděli",
+    "wishlistEmpty": "Váš seznam přání je prázdný",
+    "wishlistEmptyDesc": "Uložte si své oblíbené položky pro později",
+    "orderStatus": {
+      "delivered": "Doručeno",
+      "preparing": "Připravuje se",
+      "onTheWay": "Na cestě"
+    }
+  },
+  "footer": {
+    "description": "Autentické jihoindické chutě připravené s láskou a tradicí. Zažijte bohaté dědictví indických kulinářských pokladů.",
+    "explore": "Prozkoumat",
+    "support": "Podpora",
+    "contactUs": "Kontaktujte nás",
+    "catering": "Catering",
+    "events": "Akce",
+    "faqs": "Časté dotazy",
+    "privacyPolicy": "Zásady ochrany osobních údajů",
+    "termsOfService": "Podmínky služby",
+    "copyright": "© {{year}} SpiceGarden. Všechna práva vyhrazena.",
+    "madeWith": "Vytvořeno s ❤️ pro milovníky jídla"
+  },
+  "language": {
+    "select": "Vybrat jazyk",
+    "cs": "Čeština",
+    "en": "English"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "categories": "Categories",
+    "menu": "Menu",
+    "aboutUs": "About Us",
+    "aboutIndianFood": "About Indian Food",
+    "login": "Login",
+    "myAccount": "My Account"
+  },
+  "hero": {
+    "title": "Authentic South Indian Flavors",
+    "subtitle": "Experience the rich heritage of South Indian cuisine with our traditional recipes, crafted with love and care for generations.",
+    "orderNow": "Order Now",
+    "scrollDown": "Explore Menu"
+  },
+  "categories": {
+    "title": "Explore Categories",
+    "breakfast": "Breakfast",
+    "meals": "Meals",
+    "snacks": "Snacks",
+    "beverages": "Beverages"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Discover our carefully curated selection of authentic South Indian dishes",
+    "addToCart": "Add to Cart",
+    "veg": "Vegetarian",
+    "nonVeg": "Non-Vegetarian"
+  },
+  "popular": {
+    "title": "Popular Dishes",
+    "subtitle": "Loved by thousands of food enthusiasts"
+  },
+  "features": {
+    "title": "Why Choose Us",
+    "subtitle": "We're committed to bringing you the most authentic South Indian experience, right at your fingertips",
+    "authentic": "Authentic Recipes",
+    "authenticDesc": "Traditional recipes passed down through generations",
+    "fresh": "Fresh Ingredients",
+    "freshDesc": "Daily fresh, locally sourced ingredients",
+    "fast": "Fast Delivery",
+    "fastDesc": "Hot food delivered to your door in 30 minutes",
+    "quality": "Premium Quality",
+    "qualityDesc": "Only the finest ingredients for your meal"
+  },
+  "testimonials": {
+    "title": "Customer Love",
+    "subtitle": "Don't just take our word for it – hear what our happy customers have to say",
+    "verifiedCustomer": "Verified Customer"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "A Passion for Authentic Flavors",
+    "description": "SpiceGarden was born from a deep love for South Indian cuisine and a desire to share these incredible flavors with the world. Our journey began in a small kitchen, where family recipes were passed down through generations.",
+    "mission": "Our mission is to bring authentic South Indian flavors to every home, preserving tradition while embracing modern convenience."
+  },
+  "indianFood": {
+    "title": "The Magic of South Indian Cuisine",
+    "subtitle": "Discover the rich heritage, science, and artistry behind the flavors that have enchanted food lovers for centuries",
+    "spices": {
+      "title": "The Science of Spices",
+      "description": "South Indian cuisine uses over 30 different spices, each carefully selected for their medicinal properties and flavor profiles. Turmeric for its anti-inflammatory benefits, black pepper for digestion, and curry leaves for their antioxidant properties."
+    },
+    "fermentation": {
+      "title": "The Art of Fermentation",
+      "description": "Traditional South Indian dishes like idli, dosa, and appam rely on natural fermentation, a process that enhances nutritional value, aids digestion, and creates the unique tangy flavor that defines these beloved dishes."
+    },
+    "coconut": {
+      "title": "Coconut: The Tree of Life",
+      "description": "The coconut palm is central to South Indian cooking. From coconut oil for cooking to coconut milk in curries, grated coconut in chutneys, and coconut water for refreshment – no part goes to waste."
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyDesc": "Add some delicious items from our menu",
+    "subtotal": "Subtotal",
+    "tax": "Tax (5%)",
+    "total": "Total",
+    "checkout": "Proceed to Checkout"
+  },
+  "login": {
+    "title": "Welcome Back!",
+    "subtitle": "Enter your phone number to continue",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "Enter phone number",
+    "sendOtp": "Send OTP",
+    "otpTitle": "Verify Your Number",
+    "otpSubtitle": "Enter the 4-digit code sent to",
+    "verifyOtp": "Verify OTP",
+    "resendOtp": "Resend OTP",
+    "success": "Login Successful!",
+    "successDesc": "Welcome back to SpiceGarden"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "orderSummary": "Order Summary",
+    "deliveryAddress": "Delivery Address",
+    "addressPlaceholder": "Enter your full address",
+    "paymentMethod": "Payment Method",
+    "upi": "UPI",
+    "card": "Card",
+    "wallet": "Wallet",
+    "placeOrder": "Place Order",
+    "processing": "Processing..."
+  },
+  "orderSuccess": {
+    "title": "Order Placed Successfully!",
+    "subtitle": "Your order has been confirmed and will be prepared soon.",
+    "orderId": "Order ID",
+    "estimatedTime": "Estimated Delivery",
+    "minutes": "minutes",
+    "continueShopping": "Continue Shopping"
+  },
+  "account": {
+    "title": "My Account",
+    "orders": "My Orders",
+    "wishlist": "My Wishlist",
+    "logout": "Logout",
+    "ordersEmpty": "No orders yet",
+    "ordersEmptyDesc": "Place your first order to see it here",
+    "wishlistEmpty": "Your wishlist is empty",
+    "wishlistEmptyDesc": "Save your favorite items for later",
+    "orderStatus": {
+      "delivered": "Delivered",
+      "preparing": "Preparing",
+      "onTheWay": "On the Way"
+    }
+  },
+  "footer": {
+    "description": "Authentic South Indian flavors crafted with love and tradition. Experience the rich heritage of India's culinary treasures.",
+    "explore": "Explore",
+    "support": "Support",
+    "contactUs": "Contact Us",
+    "catering": "Catering",
+    "events": "Events",
+    "faqs": "FAQs",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "copyright": "© {{year}} SpiceGarden. All rights reserved.",
+    "madeWith": "Crafted with ❤️ for food lovers"
+  },
+  "language": {
+    "select": "Select Language",
+    "cs": "Čeština",
+    "en": "English"
+  }
+}
